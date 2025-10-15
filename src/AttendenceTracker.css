@@ -1,0 +1,97 @@
+/* attendance-tracker.css */
+
+.attendance-tracker-container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    font-family: Arial, sans-serif;
+}
+
+.attendance-tracker-container h1 {
+    text-align: center;
+    color: #333;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* --- Summary Section --- */
+.attendance-summary {
+    background-color: #e6f7ff;
+    padding: 10px 15px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    text-align: center;
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #0050b3;
+}
+
+.present-count {
+    color: #008000; /* Green for the count */
+}
+
+/* --- Student List --- */
+.student-list {
+    list-style: none;
+    padding: 0;
+}
+
+.student-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+}
+
+/* Style for present vs. absent students */
+.student-item.present {
+    background-color: #f6ffed; /* Light green background */
+    border-left: 5px solid #52c41a;
+}
+
+.student-item.absent {
+    background-color: #fff1f0; /* Light red/pink background */
+    border-left: 5px solid #ff4d4f;
+}
+
+.checkbox-label {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    flex-grow: 1; /* Allows the label to take up space */
+}
+
+.checkbox-label input[type="checkbox"] {
+    margin-right: 15px;
+    /* Increase size of checkbox for better visibility */
+    transform: scale(1.3);
+    accent-color: #1890ff; /* Blue accent color */
+}
+
+.student-name {
+    font-size: 1em;
+    font-weight: 500;
+    color: #333;
+}
+
+.student-item.present .student-name {
+    text-decoration: none; /* No strikethrough for present */
+}
+
+.student-item.absent .student-name {
+    color: #595959;
+}
+
+.status-badge {
+    font-size: 0.9em;
+    font-weight: bold;
+    padding: 4px 8px;
+    border-radius: 4px;
+}

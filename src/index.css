@@ -1,0 +1,31 @@
+/* index.css (Global Styles - Updated for Centering) */
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+/* * The key to centering: 
+* 1. Set min-height to 100vh (viewport height)
+* 2. Use Flexbox properties (display, justify-content, align-items)
+*/
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #eb98d5; 
+  
+  /* --- CENTERING CODE --- */
+  display: flex; /* Enables flex container */
+  justify-content: center; /* Centers horizontally */
+  align-items: center; /* Centers vertically */
+}
+
+/* Ensure the root element also centers its content if needed, 
+   though the body should handle it for our single component */
+#root {
+  width: 100%; /* Allows the root to stretch and respect the max-width of the component */
+  display: flex;
+  justify-content: center;
+}
